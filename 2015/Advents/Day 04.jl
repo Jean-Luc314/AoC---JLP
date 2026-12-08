@@ -1,6 +1,4 @@
 # Packages
-using Pkg
-Pkg.add("MD5")
 using MD5
 # Functions
 function is_not_mineable(hash::String, pad::Int = 5)::Bool
